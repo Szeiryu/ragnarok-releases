@@ -1,0 +1,37 @@
+# Novedades de Ragnarök
+
+## 1.31 (2026-12-30)
+
+En Ajustes, «Tengo un código» ahora canjea los códigos de regalo del equipo. Sonidos nuevos en camino para lo que llega el 8 de enero.
+
+## 1.30 (2026-12-29)
+
+Ragnarök ya está también en inglés: se elige solo según tu teléfono y se cambia en Ajustes. Cuadros de aviso más legibles. Y algo nuevo llega el 8 de enero.
+
+## 1.29 (2026-12-24)
+
+Los frascos que consigues con una carrera empezada salen en la pelea siguiente, los avisos aparecen de a uno y lo que escribes en un reporte no se borra al girar el teléfono.
+
+## 1.28 (2026-12-23)
+
+Ahora se entra con una cuenta, con correo o con Google, y tu progreso del teléfono se conserva. Tienda Comprar Lágrimas con dibujos nuevos y animados, Bendición de Freyja, avisos y regalos, Mis reportes con respuestas del equipo, altares corregidos y caminos sin número.
+
+## 1.27 (2026-12-22)
+
+Nuevo botón Reportar un problema en Ajustes, para avisar de errores sin salir del juego. Y arreglo del actualizador: después de dar el permiso para instalar, la actualización continúa sin descargarse otra vez.
+
+## 1.26 (2026-12-21)
+
+Arte nuevo y animado: retratos, dioses, jefes, enemigos y fondos de los actos. Los dioses, jefes y enemigos se mueven y los remates muestran la animación de la carta. Descripciones nuevas para el lector de pantalla, con una línea de escena en cada acto.
+
+## 1.25 (2026-12-21)
+
+Las cartas ya no repiten el nombre, el rango y el coste al leerlas con lector de pantalla. Nuevo ambiente de ruinas en el mapa de la aventura de Hel. Mejoras internas y pruebas más firmes.
+
+## 1.24 (2026-12-20)
+
+Nueva Copia de la cuenta en Ajustes: guarda tu cuenta en un archivo, por ejemplo en tu Drive, y restáurala si cambias de teléfono. Trece cartas estrenan palabras (Innata, Retener, Agotar, Forja y Réplica) y todas las pantallas las dicen. Desde esta versión las actualizaciones llegan desde GitHub.
+
+## 1.23 (2026-12-19)
+
+Versión 1.23 de Ragnarök.
