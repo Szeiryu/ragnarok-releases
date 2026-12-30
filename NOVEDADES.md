@@ -1,5 +1,9 @@
 # Novedades de Ragnarök
 
+## 1.32 (2026-12-30)
+
+Sonidos nuevos en todas las cartas, en el combate y en la interfaz: cada carta suena a lo que hace, los lobos aúllan como lobos y el turno del enemigo se reconoce de oído. Cada facción estrena músicas.
+
 ## 1.31 (2026-12-30)
 
 En Ajustes, «Tengo un código» ahora canjea los códigos de regalo del equipo. Sonidos nuevos en camino para lo que llega el 8 de enero.
