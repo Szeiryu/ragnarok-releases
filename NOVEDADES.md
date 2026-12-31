@@ -1,5 +1,9 @@
 # Novedades de Ragnarök
 
+## 1.33 (2026-12-30)
+
+Ambientes y músicas nuevas, menús ordenados por secciones y un botón para reclamar las recompensas de todos los pases de una vez.
+
 ## 1.32 (2026-12-30)
 
 Sonidos nuevos en todas las cartas, en el combate y en la interfaz: cada carta suena a lo que hace, los lobos aúllan como lobos y el turno del enemigo se reconoce de oído. Cada facción estrena músicas.
