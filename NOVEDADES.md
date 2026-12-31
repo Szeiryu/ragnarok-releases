@@ -1,5 +1,9 @@
 # Novedades de Ragnarök
 
+## 1.34 (2026-12-30)
+
+La pantalla de créditos ya no está en el menú principal; las menciones quedan en Acerca del juego.
+
 ## 1.33 (2026-12-30)
 
 Ambientes y músicas nuevas, menús ordenados por secciones y un botón para reclamar las recompensas de todos los pases de una vez.
