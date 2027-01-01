@@ -1,5 +1,9 @@
 # Novedades de Ragnarök
 
+## 1.35 (2027-01-01)
+
+Tu perfil se guarda en tu cuenta y vuelve en otro teléfono. En el menú está «Mi cuenta», con «Guardar ahora»; si hay dos partidas distintas, eliges cuál conservar.
+
 ## 1.34 (2026-12-30)
 
 La pantalla de créditos ya no está en el menú principal; las menciones quedan en Acerca del juego.

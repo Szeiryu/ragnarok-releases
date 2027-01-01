@@ -8,7 +8,7 @@ Está pensado desde el principio para jugarse sin ver: todo lo que aparece en pa
 
 Entra en [Releases](https://github.com/Szeiryu/ragnarok-releases/releases/latest) y baja `ragnarok.apk`. Necesitas Android 7 o posterior. La primera vez, Android te pedirá permiso para instalar apps desde el navegador. Después el juego te avisa cuando hay una versión nueva.
 
-Para jugar se entra con una cuenta, con correo o con Google. Está en español y en inglés, y puedes canjear códigos de regalo en Ajustes, «Tengo un código».
+Para jugar se entra con una cuenta, con correo o con Google. Desde la 1.35 el perfil se guarda en ella y vuelve en otro teléfono; si los dos lados cambiaron, eliges cuál conservar y antes se guarda una copia. El juego guarda tu correo, tu nombre de usuario, la versión y las fechas de uso; el correo solo lo ve quien lo desarrolla. Está en español y en inglés, y puedes canjear códigos de regalo en Ajustes, «Tengo un código».
 
 ## Problemas e ideas
 
@@ -18,4 +18,4 @@ Más juegos y noticias en [szeiryu.com](https://szeiryu.com). Novedades de cada 
 
 ## English
 
-Ragnarök is a dark combat card game for Android, fully playable with TalkBack and also visually. Download `ragnarok.apk` from [Releases](https://github.com/Szeiryu/ragnarok-releases/releases/latest). Android 7 or later. Available in Spanish and English.
+Ragnarök is a dark combat card game for Android, fully playable with TalkBack and also visually. Download `ragnarok.apk` from [Releases](https://github.com/Szeiryu/ragnarok-releases/releases/latest). Android 7 or later. Your profile is saved to your account and comes back on another phone. Available in Spanish and English.
