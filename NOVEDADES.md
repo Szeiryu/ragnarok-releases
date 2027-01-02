@@ -1,5 +1,9 @@
 # Novedades de Ragnarök
 
+## 1.36 (2027-01-01)
+
+En Ajustes puedes regular por separado música, ambiente, cartas, combate y sonidos del juego. El toque ya no tapa el sonido de la carta, que ahora suena más suave.
+
 ## 1.35 (2027-01-01)
 
 Tu perfil se guarda en tu cuenta y vuelve en otro teléfono. En el menú está «Mi cuenta», con «Guardar ahora»; si hay dos partidas distintas, eliges cuál conservar.
