@@ -1,5 +1,14 @@
 # Novedades de Ragnarök
 
+## 1.37 (2027-01-02)
+
+- La aventura de Hel se puede volver a jugar en cuatro dificultades: Fácil, Normal, Difícil y Distorsionado, cada una con su recompensa.
+- Los nueve jefes de Hel tienen retos propios, con sonidos, ambientes, músicas y señales visuales. Los que piden mover el teléfono también tienen botón.
+- «El relato» cuenta la mitología antes de bajar.
+- Los cuatro jefes de facción tienen mecanismos nuevos.
+- Tres palabras nuevas, Rendir, Ritual y Reacción, y quince cartas neutrales.
+- Remates moviendo el teléfono: se activan en Ajustes.
+
 ## 1.36 (2027-01-01)
 
 En Ajustes puedes regular por separado música, ambiente, cartas, combate y sonidos del juego. El toque ya no tapa el sonido de la carta, que ahora suena más suave.
