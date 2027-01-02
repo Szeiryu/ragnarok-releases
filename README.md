@@ -4,6 +4,8 @@ Juego de cartas de combate para Android. Juegas cartas en cadena (rangos I, II, 
 
 Está pensado desde el principio para jugarse sin ver: todo lo que aparece en pantalla se oye con TalkBack, nada depende solo del color ni de arrastrar, y la mecha se detiene mientras el lector habla. También se juega viendo, con retratos, fondos y animaciones.
 
+Además de la carrera hay un modo Aventura, «Los secretos de Hel», con nueve jefes, cada uno con su propio reto, y cuatro dificultades con recompensa. Los remates se pueden hacer con botones o moviendo el teléfono.
+
 ## Descargar
 
 Entra en [Releases](https://github.com/Szeiryu/ragnarok-releases/releases/latest) y baja `ragnarok.apk`. Necesitas Android 7 o posterior. La primera vez, Android te pedirá permiso para instalar apps desde el navegador. Después el juego te avisa cuando hay una versión nueva.
